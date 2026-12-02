@@ -1,0 +1,14 @@
+version: '3'
+
+tasks:
+  notes:
+    desc: Render the release notes
+    sources: [release.json, render.mjs]
+    generates: [out/notes.txt]
+    cmds:
+      - node render.mjs notes release.json out/notes.txt
+
+  verify:
+    desc: Check whether release notes are current
+    cmds:
+      - task --status notes

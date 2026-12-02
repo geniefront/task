@@ -1,0 +1,4 @@
+{"version":"2.0.0","tasks":[
+  {"label":"Release: notes","type":"process","command":"bash","args":[".workshop/run.sh","notes"],"problemMatcher":[]},
+  {"label":"Release: package","type":"process","command":"bash","args":[".workshop/run.sh","package"],"problemMatcher":[]}
+]}
